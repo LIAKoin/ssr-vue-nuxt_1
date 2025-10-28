@@ -1,75 +1,37 @@
-# Nuxt Minimal Starter
+# Multi-page Vue + TypeScript Website
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+**Project Goal:**  
+This project demonstrates modern frontend skills: server-side rendering (SSR), Vue 3, TypeScript, HTML, CSS/SCSS, responsive design, and building a multi-page website.
 
-## Setup
+**Key Features:**  
+- **Server-Side Rendering (SSR):** Fast initial load and SEO-friendly pages using Nuxt 3  
+- **Vue 3 & TypeScript:** Reactive and type-safe frontend development  
+- **Component-Based Architecture:** Reusable components like Header, Footer, and Dropdowns  
+- **Responsive Design:** Works on desktop, tablet, and mobile devices  
+- **Clean HTML & SCSS:** Semantic markup and well-structured styles  
 
-Make sure to install dependencies:
+**Purpose:**  
+This project is a portfolio example showing:  
+- Mastery of Vue 3 and TypeScript  
+- Building multi-page websites  
+- Organizing responsive layouts and reusable components  
+- Knowledge of SSR and frontend best practices  
 
+**How to Run:**  
+1. Clone the repository:  
 ```bash
-# npm
+git clone https://github.com/LIAKoin/ssr-vue-nuxt_1
+cd ssr-vue-nuxt_1
+```  
+2. Install dependencies:  
+```bash
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
+```  
+3. Start the development server:  
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+```  
+4. Open in your browser:  
 ```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
+http://localhost:3000
 ```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
